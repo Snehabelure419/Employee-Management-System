@@ -3,6 +3,7 @@
 
 An Employee Management System built using Python and Django to simplify employee record management through CRUD operations and a user-friendly web interface.
 
+<<<<<<< HEAD
 ## 🚀 Features
 
 - Add new employee records
@@ -119,3 +120,6 @@ Based on the Employee Management System repository by Abhi-Dadge.
 ⭐ If you find this project useful, give it a star!
 
 **Customized with ❤️ by Sneha Belure**
+=======
+![Project Screenshot](HomePage.png)
+>>>>>>> 3529fd4 (Updated Employee Management System)
